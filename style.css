@@ -1,0 +1,144 @@
+@font-face{
+  font-family: "Open Sans";
+  src: url("/Users/stevenwang/Desktop/Hey Mark/Open Sans/OpenSans-B9K8.ttf");
+}
+
+@font-face{
+  font-family: "Open Sans";
+  src: url("/Users/stevenwang/Desktop/Hey Mark/Open Sans/OpenSansBold-8wJJ.ttf");
+  font-weight: bold;
+}
+
+@font-face{
+  font-family: "Open Sans";
+  src: url("/Users/stevenwang/Desktop/Hey Mark/Open Sans/OpenSansBoldItalic-YWD4.ttf");
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face{
+  font-family: "Open Sans";
+  src: url("/Users/stevenwang/Desktop/Hey Mark/Open Sans/OpenSansItalic-KwXl.ttf");
+  font-style: italic;
+}
+
+@font-face{
+  font-family: "Open Sans";
+  src: url("/Users/stevenwang/Desktop/Hey Mark/Open Sans/OpenSansLight-2Yxe.ttf");
+  font-weight: 300;
+}
+
+@font-face{
+  font-family: "Open Sans";
+  src: url("/Users/stevenwang/Desktop/Hey Mark/Open Sans/OpenSansLightItalic-92rj.ttf");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face{
+  font-family: "Open Sans";
+  src: url("/Users/stevenwang/Desktop/Hey Mark/Open Sans/OpenSansExtraBold-rpoL.ttf");
+  font-weight: 800;
+}
+
+@font-face{
+  font-family: "Open Sans";
+  src: url("/Users/stevenwang/Desktop/Hey Mark/Open Sans/OpenSansExtraBoldItalic-Mmon.ttf");
+  font-weight: 800;
+  font-style: italic;
+}
+
+@font-face{
+  font-family: "Open Sans";
+  src: url("/Users/stevenwang/Desktop/Hey Mark/Open Sans/OpenSansSemiBold-wO7w.ttf");
+  font-weight: 600;
+}
+
+@font-face{
+  font-family: "Open Sans";
+  src: url("/Users/stevenwang/Desktop/Hey Mark/Open Sans/OpenSansSemiBoldItalic-7vaB.ttf");
+  font-weight: 600;
+  font-style: italic;
+}
+
+:root {
+  --top-bottom-margin: 20px;
+  --left-right-margin: 15%;
+  --bottom-margin-radio: 40px;
+}
+
+p, h1, h2 {
+  text-align: center;
+  font-family: "Open Sans", sans-serif;
+}
+
+p {
+  font-size: 1.2rem;
+  margin: var(--top-bottom-margin) var(--left-right-margin); /* paragraph center */
+}
+
+h2 {
+  margin: 50px auto 15px;
+}
+
+audio {
+  width: 40%;
+  margin: 0 30%; /* audio center */
+}
+
+.number {
+  margin: 15px var(--left-right-margin);
+}
+
+/* intro */
+
+.scrolling {
+  position: sticky;
+  top: 0px;
+  background-color: white;
+  z-index: 1;
+  border: dotted 2px #F28DDC;
+  max-width: 70%;
+  margin: 0 auto;
+}
+
+.scrolling p {
+  color: #F28DDC;
+}
+
+.scrolling p:first-child {
+  margin-top: 4px;
+}
+
+.scrolling audio:last-child {
+  margin-bottom: 4px;
+}
+
+/* individual interval */
+
+.interval {
+  max-width: 70%;
+  margin: 0 auto var(--bottom-margin-radio);
+  border: dotted 2px black;
+}
+
+.interval audio{
+  margin-top: 12px;
+}
+
+.interval div{
+  margin-bottom: 12px;
+}
+
+.radio-button {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  justify-content: center;
+}
+
+/* submit button */
+
+.center-item {
+  display: grid;
+  justify-content: center;
+}
